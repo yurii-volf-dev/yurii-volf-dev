@@ -1,7 +1,7 @@
 # Yurii Volf — AI System Architect & Senior Full-Stack / Web3 Engineer
 
 > **100% Remote · Odesa, Ukraine (EET / UTC+2 — EU & US East overlap)**
-> Architecting production AI control planes, Model Context Protocol (MCP) infrastructure, zero-dependency TypeScript/Node.js v24 backends, hybrid RAG retrieval pipelines, and audited Web3 systems.
+> Architecting production AI control planes, Model Context Protocol (MCP) infrastructure, zero-dependency TypeScript/Node.js v24 backends, hybrid RAG retrieval pipelines, and security-hardened Web3 systems.
 
 [![Website](https://img.shields.io/badge/Portfolio-yuriivolf.dev-3b82f6?style=flat-square)](https://yuriivolf.dev)
 [![Live Demo](https://img.shields.io/badge/Live%20Control%20Plane-demo.yuriivolf.dev-0f766e?style=flat-square)](https://demo.yuriivolf.dev)
@@ -20,7 +20,7 @@
 | [**hybrid-rag-ingestion-kit**](https://github.com/yurii-volf-dev/hybrid-rag-ingestion-kit) | Secure RAG ingestion & retrieval engine with SSRF URL guard, automated secret redaction, heading-aware Markdown chunker, Okapi BM25 + 256-dim vector RRF fusion & SHA-256 snapshots | TypeScript 5.8 · Node.js v24 · REST + UI | **6/6 passing**<br/>[![CI](https://github.com/yurii-volf-dev/hybrid-rag-ingestion-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/hybrid-rag-ingestion-kit/actions/workflows/ci.yml) |
 | [**idempotent-payment-ledger**](https://github.com/yurii-volf-dev/idempotent-payment-ledger) | Financial payment reservation & settlement engine with HMAC quotes, HTTP Idempotency-Key locks, Ed25519 ownership proofs, Stripe-style HMAC webhooks, fsync SHA-256 WAL & 7-day reconciler | TypeScript 5.8 · Node.js v24 · REST + UI | **6/6 passing**<br/>[![CI](https://github.com/yurii-volf-dev/idempotent-payment-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/idempotent-payment-ledger/actions/workflows/ci.yml) |
 | [**saas-rbac-starter**](https://github.com/yurii-volf-dev/saas-rbac-starter) | Multi-tenant SaaS RBAC backend with scrypt auth, RFC 7519 HS256 JWTs, refresh token family theft revocation, non-escalating scoped API keys, tenant-isolated SSE & SHA-256 audit chains | TypeScript 5.8 · Node.js v24 · REST + UI | **5/5 passing**<br/>[![CI](https://github.com/yurii-volf-dev/saas-rbac-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/saas-rbac-starter/actions/workflows/ci.yml) |
-| [**solidity-vesting-sale-suite**](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite) | Audited Solidity 0.8.24 + OpenZeppelin 5 suite: 28M capped ERC-20 with `_update` linear vesting lock, 12-round progressive price controller, reentrancy-guarded sale & 9-tier ERC-1155 staking pass | Solidity 0.8.24 · OpenZeppelin 5 · Hardhat | **16/16 passing**<br/>[![CI](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite/actions/workflows/ci.yml) |
+| [**solidity-vesting-sale-suite**](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite) | Security-hardened Solidity 0.8.24 + OpenZeppelin 5 suite: 28M capped ERC-20 with `_update` linear vesting lock, 12-round progressive price controller, reentrancy-guarded sale & 9-tier ERC-1155 staking pass | Solidity 0.8.24 · OpenZeppelin 5 · Hardhat | **16/16 passing**<br/>[![CI](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/solidity-vesting-sale-suite/actions/workflows/ci.yml) |
 
 ---
 
