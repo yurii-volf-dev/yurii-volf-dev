@@ -5,7 +5,7 @@
 
 [![Website](https://img.shields.io/badge/Portfolio-yuriivolf.dev-3b82f6?style=flat-square)](https://yuriivolf.dev)
 [![Live Demo](https://img.shields.io/badge/Live%20Control%20Plane-demo.yuriivolf.dev-0f766e?style=flat-square)](https://demo.yuriivolf.dev)
-[![Workspace Video](https://img.shields.io/badge/Workspace%20Demo-28s%204K-dc2626?style=flat-square)](https://youtu.be/J42XLxXDHkM)
+[![Workspace Video](https://img.shields.io/badge/Workspace%20Demo-28s%204K-dc2626?style=flat-square)](https://youtu.be/DFCDu53Scyw)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yurii--volf--dev-0a66c2?style=flat-square)](https://www.linkedin.com/in/yurii-volf-dev/)
 [![Email](https://img.shields.io/badge/Email-yurii.volf.dev%40gmail.com-334155?style=flat-square)](mailto:yurii.volf.dev@gmail.com)
 
