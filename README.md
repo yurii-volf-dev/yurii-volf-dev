@@ -11,7 +11,7 @@
 
 ---
 
-## Flagship Open-Source Repositories (MIT · 9 Green-CI Suites · 87/87 Tests)
+## Flagship Open-Source Repositories (MIT · 10 Green-CI Suites · 108/108 Tests)
 
 | Repository | Architecture & Security Focus | Stack | Tests & CI |
 |---|---|---|---|
@@ -24,6 +24,7 @@
 | [**support-agent-desk**](https://github.com/yurii-volf-dev/support-agent-desk) | 5-stage AI support desk with grounded RAG citations, deterministic QA judge, atomic PostgreSQL human escalation queue, RAG Failure Diagnostics Clinic & 64-ticket CI eval gate (`98.44%` replay accuracy, `19/20` human-audit agreement) | Python 3.12 · FastAPI · PostgreSQL 16 · Docker | **13/13 passing** (+ 64-ticket eval gate)<br/>[![CI](https://github.com/yurii-volf-dev/support-agent-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/support-agent-desk/actions/workflows/ci.yml) |
 | [**mcp-gateway-k8s**](https://github.com/yurii-volf-dev/mcp-gateway-k8s) | Distributed 3-replica MCP gateway on Kubernetes (Helm v3, HPA, PDB, NetworkPolicy) with Redis 7 Lua sliding-window rate limits, PostgreSQL 16 atomic single-use approvals, SHA-256 audit chain & live `kind`/`k6` pod-chaos CI | TypeScript 5.8 · Kubernetes/Helm · Redis 7 · PG 16 · k6 | **9/9 passing** (+ kind/k6 chaos CI)<br/>[![CI](https://github.com/yurii-volf-dev/mcp-gateway-k8s/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/mcp-gateway-k8s/actions/workflows/ci.yml) |
 | [**rkv**](https://github.com/yurii-volf-dev/rkv) | Sharded Redis-compatible (RESP2) TCP server in safe Rust (`#![forbid(unsafe_code)]`) on Tokio with TTL expiry, LRU/noeviction, AOF durability modes (`always`/`everysec`/`no`), Pub/Sub, Prometheus/Grafana & Redis 7.4.4 benchmarks (`274k` SET ops/s at `P=16`) | Rust 2021 · Tokio · RESP2 · Prometheus · Docker | **8/8 passing** (+ proptest & cargo-deny)<br/>[![CI](https://github.com/yurii-volf-dev/rkv/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/rkv/actions/workflows/ci.yml) |
+| [**exchange-connector-rs**](https://github.com/yurii-volf-dev/exchange-connector-rs) | Typed async connector for crypto exchange & OTC partner APIs in safe Rust (`#![forbid(unsafe_code)]`): HMAC-SHA256 request signing, exact `Decimal` amounts, idempotent orders with conflict detection, rate limiting, `Retry-After`-aware backoff, 3-state circuit breaker & raw-byte webhook verification with nonce replay protection | Rust 2021 · Tokio · reqwest/rustls · HMAC-SHA256 | **21/21 passing** (incl. proptest, + cargo-deny)<br/>[![CI](https://github.com/yurii-volf-dev/exchange-connector-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/exchange-connector-rs/actions/workflows/ci.yml) |
 
 > Open-source reference implementations built in December 2026 to demonstrate architecture, security, and testing patterns used in client work.
 
@@ -32,5 +33,5 @@
 ## Core Engineering Highlights
 
 - **AI Systems & Multi-Agent Infrastructure:** Custom Model Context Protocol (MCP) servers (`@modelcontextprotocol/sdk` & raw JSON-RPC 2.0), Claude Code (31 domain skills) + Antigravity CLI workflows, SQL/vector retrieval, content-addressed ingestion, and cryptographic human sign-off gates.
-- **Backend & Cloud Operations:** Express 5, TypeScript 5.8, Node.js v24 ESM, Python 3.12 (FastAPI), Rust (open-source Tokio/RESP2 reference project `rkv`), OAuth 2.1 / JWT / RBAC, Redis rate limiting, MongoDB/PostgreSQL, Docker, Kubernetes/Helm (`mcp-gateway-k8s`), PM2, NGINX, systemd timers, and Cloudflare Workers/Tunnels across **13+ operated web properties**.
+- **Backend & Cloud Operations:** Express 5, TypeScript 5.8, Node.js v24 ESM, Python 3.12 (FastAPI), Rust (open-source Tokio reference projects: RESP2 server `rkv` and exchange/OTC API connector `exchange-connector-rs`), OAuth 2.1 / JWT / RBAC, Redis rate limiting, MongoDB/PostgreSQL, Docker, Kubernetes/Helm (`mcp-gateway-k8s`), PM2, NGINX, systemd timers, and Cloudflare Workers/Tunnels across **13+ operated web properties**.
 - **Web3 & Smart Contract Security:** **5 Ethereum mainnet contracts** deployed (ERC-20, RBAC, bundles vendor, reentrancy-guarded NFT claims) + 4-contract Hardhat reference suite (**16/16 Solidity tests**, independent audit pending) and a live **Solana / Metaplex Core** Ed25519 payment verification server (**69/69 storefront & order tests**).
